@@ -1,0 +1,11 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/announcements/announcements",
+    "pages/activities/activities",
+    "pages/admin/admin"
+  ],
+  "window": {
+    "navigationBarTitleText": "呼和浩特市互联网协会"
+  }
+}

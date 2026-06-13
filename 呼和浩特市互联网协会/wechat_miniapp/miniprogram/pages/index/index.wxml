@@ -1,0 +1,7 @@
+<view class="container">
+  <text>欢迎来到呼和浩特市互联网协会</text>
+  <button bindtap="doLogin">微信登录（示例）</button>
+  <navigator url="/pages/announcements/announcements">公告</navigator>
+  <navigator url="/pages/activities/activities">活动报名</navigator>
+  <navigator url="/pages/admin/admin">管理员入口</navigator>
+</view>
